@@ -118,6 +118,8 @@
 
 - [DjMirror Pulse](https://djmirror.com/) - Real-time audio-reactive visuals and DMX lighting control for live DJ sets, as a standalone desktop application.
 
+- [SoundBench Spectrogram Generator](https://soundbench.net/spectrogram-generator/) - Turn an audio file into a spectrogram image with adjustable size, frequency scale and dynamic range, downloadable as a PNG up to 4K. Runs in the browser, no upload.
+
 ## Experiments on Codepen
 
 - [SVG Animated Drum Kit](http://codepen.io/iamjoshellis/full/KVdQqm/) - Play an amazing Drum made with SVG and realistic sounds by @iamjoshellis.
