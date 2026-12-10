@@ -44,6 +44,7 @@
 - [How to Make Electronic Music Freebies](http://howtomakeelectronicmusic.com/category/freebies)
 - [Motion Sound](http://motionsound.io/)
 - [Cava](https://github.com/karlstav/cava#latency-notes) - A cross-platform terminal visualizer. 
+- [SCloudConvert](https://scloudconvert.com/) - Free online audio format converter for preparing audio tracks.
 
 
 ## Experiments
