@@ -117,6 +117,7 @@
 - [Nutilz Audio Waveform Generator](https://nutilz.com/audio-waveform-generator) - Upload an MP3, WAV, OGG, M4A or FLAC file and instantly generate a customizable waveform visualization (bars, mirrored bars, or line) using the Web Audio API, downloadable as a PNG. Runs entirely in the browser, no upload.
 
 - [DjMirror Pulse](https://djmirror.com/) - Real-time audio-reactive visuals and DMX lighting control for live DJ sets, as a standalone desktop application.
+- [Overgrow](https://bnsh.io/overgrow/) - A slime mould (Physarum) simulation that grows across a track's cover art in time with the audio, in the browser with WebGL2. Free preview; the MP4 export version is paid.
 
 ## Experiments on Codepen
 
