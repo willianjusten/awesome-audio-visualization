@@ -161,6 +161,7 @@
 - [standardized-audio-context](https://github.com/chrisguttandin/standardized-audio-context) - A cross-browser implementation of the AudioContext which aims to closely follow the standard.
 - [web-audio-beat-detector](https://github.com/chrisguttandin/web-audio-beat-detector) - A beat detection utility which is using the Web Audio API.
 - [meyda](https://github.com/meyda/meyda) - Audio feature extraction for JavaScript.
+- [pcm-recorder-worklet](https://github.com/kinverylong-ai/pcm-recorder-worklet) - Self-contained Web Audio `AudioWorkletProcessor` downsampling 48 kHz Float32 microphone input to 16 kHz Int16 PCM frames with RMS energy gating (MIT).
 
 
 ## Libraries Visualization
