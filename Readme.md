@@ -117,6 +117,7 @@
 - [Nutilz Audio Waveform Generator](https://nutilz.com/audio-waveform-generator) - Upload an MP3, WAV, OGG, M4A or FLAC file and instantly generate a customizable waveform visualization (bars, mirrored bars, or line) using the Web Audio API, downloadable as a PNG. Runs entirely in the browser, no upload.
 
 - [DjMirror Pulse](https://djmirror.com/) - Real-time audio-reactive visuals and DMX lighting control for live DJ sets, as a standalone desktop application.
+- [SoundFlick](https://soundflick.com/music-visualizer) - Browser-local music visualizer and synced lyric video studio (WebGL1, Web Audio API, WebCodecs) exporting 1080p/2K/4K MP4 with zero server uploads.
 
 ## Experiments on Codepen
 
