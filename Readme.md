@@ -48,6 +48,7 @@
 
 ## Experiments
 
+- [loopscope](https://github.com/clean09/loopscope) - Open-source visualizer for whatever your PC plays (system audio or a music folder), with 20+ Canvas/GLSL effects. [Browser demo](https://clean09.github.io/loopscope/?source=demo).
 - [Master Pro Audio Analyzer Suite](https://github.com/varunmaurya-git/Master-Pro-Audio-Analyzer) - 100% private, client-side Web Audio analyzer with 8192-FFT Spectrogram, RTA, and Phase Scope.
 - [Audible Visuals](https://soniaboller.github.io/audible-visuals/) - Collection of visualizers derived from the Archimedean spiral by Sonia Boller.
 - [React Player](https://dazzling-jang-471a34.netlify.com/) - A complete Audio Visualisation player with ReactJS.
