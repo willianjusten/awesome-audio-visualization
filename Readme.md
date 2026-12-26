@@ -161,6 +161,7 @@
 - [standardized-audio-context](https://github.com/chrisguttandin/standardized-audio-context) - A cross-browser implementation of the AudioContext which aims to closely follow the standard.
 - [web-audio-beat-detector](https://github.com/chrisguttandin/web-audio-beat-detector) - A beat detection utility which is using the Web Audio API.
 - [meyda](https://github.com/meyda/meyda) - Audio feature extraction for JavaScript.
+- [web-audio-yin-pitch-detector](https://github.com/zhenghuiy/web-audio-yin-pitch-detector) - Zero-dependency TypeScript/Web Audio YIN pitch detection library with a live microphone visualizer demo.
 
 
 ## Libraries Visualization
