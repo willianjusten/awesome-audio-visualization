@@ -66,6 +66,7 @@
 - [Nero](https://www.uberviz.io/viz/nero/) - WebGL Visualizer for "In The Way" by Nero.
 - [Pareidolia](https://www.uberviz.io/viz/pareidolia/) - WebGL Visualizer for "Szerencsétlen" by Venetian Snares.
 - [Splice](https://www.uberviz.io/viz/splice/) - A realtime interactive music visualizer using time-code data from Splice's upcoming visualizer API.
+- [SunoPull Audio Visualizer](https://sunopull.com/audio-visualizer) - Browser-based real-time beat-synced audio spectrum visualizer with 9:16 and 16:9 video export.
 - [Typatone](http://www.typatone.com/) - Make music while you write.
 - [Yume](http://unseen-music.com/yume/) - Campaign for Helios' "Yume" album.
 - [Silk](http://mattdesl.github.io/codevember/21.html) - 3D Audio Visualizer by Matt DesLauriers.
