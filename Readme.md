@@ -66,6 +66,7 @@
 - [Nero](https://www.uberviz.io/viz/nero/) - WebGL Visualizer for "In The Way" by Nero.
 - [Pareidolia](https://www.uberviz.io/viz/pareidolia/) - WebGL Visualizer for "Szerencsétlen" by Venetian Snares.
 - [Splice](https://www.uberviz.io/viz/splice/) - A realtime interactive music visualizer using time-code data from Splice's upcoming visualizer API.
+- [SunoPull Audio Visualizer](https://sunopull.com/audio-visualizer) - Browser-based real-time beat-synced audio spectrum visualizer with 9:16 and 16:9 video export.
 - [Typatone](http://www.typatone.com/) - Make music while you write.
 - [Yume](http://unseen-music.com/yume/) - Campaign for Helios' "Yume" album.
 - [Silk](http://mattdesl.github.io/codevember/21.html) - 3D Audio Visualizer by Matt DesLauriers.
@@ -117,7 +118,6 @@
 - [Nutilz Audio Waveform Generator](https://nutilz.com/audio-waveform-generator) - Upload an MP3, WAV, OGG, M4A or FLAC file and instantly generate a customizable waveform visualization (bars, mirrored bars, or line) using the Web Audio API, downloadable as a PNG. Runs entirely in the browser, no upload.
 
 - [DjMirror Pulse](https://djmirror.com/) - Real-time audio-reactive visuals and DMX lighting control for live DJ sets, as a standalone desktop application.
-- [SunoPull Audio Visualizer](https://sunopull.com/audio-visualizer) - Free offline browser audio visualizer and 2.5D Spotify Canvas maker with watermark-free MP4 export.
 
 ## Experiments on Codepen
 
